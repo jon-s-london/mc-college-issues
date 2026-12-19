@@ -1,0 +1,77 @@
+name: 🐛 Bug Report
+description: Crashes, freezes, broken machines or unexpected behaviour.
+title: '[Bug]: '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: 'Use this form for general gameplay or technical problems. For quest or recipe problems, use the dedicated forms.
+
+
+      Search existing issues first. Reports are public: remove passwords, access tokens, private server addresses and other personal information from logs and screenshots.'
+- type: input
+  id: version
+  attributes:
+    label: MC College version
+    description: Use the pack version, not just the Minecraft version.
+    placeholder: e.g. v0.1.0
+  validations:
+    required: true
+- type: dropdown
+  id: environment
+  attributes:
+    label: Where does this happen?
+    options:
+    - Singleplayer
+    - Multiplayer / dedicated server
+    - Both
+    - Not sure
+  validations:
+    required: true
+- type: dropdown
+  id: modified
+  attributes:
+    label: Has the pack been modified?
+    description: Includes added or removed mods, changed configs or scripts.
+    options:
+    - No — unmodified pack
+    - Yes — describe changes below
+    - Not sure
+  validations:
+    required: true
+- type: input
+  id: system
+  attributes:
+    label: Operating system / Java / launcher
+    description: Include available RAM or Java version if relevant.
+    placeholder: e.g. macOS, Java 21, CurseForge
+- type: textarea
+  id: actual
+  attributes:
+    label: What happened?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Describe the smallest set of steps needed to recreate the issue.
+    placeholder: '1. ...
+
+      2. ...
+
+      3. ...'
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What should have happened?
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Logs, screenshots and additional information
+    description: For crashes, attach the crash report and latest.log if available. Redact private information. For a recipe, include a JEI screenshot. Drag files into this field or paste a link.

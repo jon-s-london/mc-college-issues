@@ -1,0 +1,74 @@
+name: ⚙️ Progression Issue
+description: Recipe loopholes, circular dependencies, blockers and balancing.
+title: '[Progression]: '
+labels:
+- progression
+body:
+- type: markdown
+  attributes:
+    value: 'Use this form for crafting gates, mining restrictions and progression balance. Please distinguish a hard blocker from a possible shortcut.
+
+
+      Search existing issues first. Reports are public: remove passwords, access tokens, private server addresses and other personal information from logs and screenshots.'
+- type: input
+  id: version
+  attributes:
+    label: MC College version
+    description: Use the pack version, not just the Minecraft version.
+    placeholder: e.g. v0.1.0
+  validations:
+    required: true
+- type: dropdown
+  id: modified
+  attributes:
+    label: Has the pack been modified?
+    description: Includes added or removed mods, changed configs or scripts.
+    options:
+    - No — unmodified pack
+    - Yes — describe changes below
+    - Not sure
+  validations:
+    required: true
+- type: dropdown
+  id: kind
+  attributes:
+    label: Issue type
+    options:
+    - Progression blocker / circular recipe
+    - Recipe bypass / early access
+    - Mining or harvesting restriction
+    - Resource or power imbalance
+    - Technology / Magic independence
+    - Other
+  validations:
+    required: true
+- type: input
+  id: item
+  attributes:
+    label: Affected mod, item or recipe
+    placeholder: e.g. industrialforegoing:machine_frame_pity
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Describe the progression problem
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How did you discover or reproduce it?
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What progression or balance did you expect?
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Logs, screenshots and additional information
+    description: For crashes, attach the crash report and latest.log if available. Redact private information. For a recipe, include a JEI screenshot. Drag files into this field or paste a link.
